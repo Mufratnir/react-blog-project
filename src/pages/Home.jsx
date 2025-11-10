@@ -5,7 +5,7 @@ const Home = () => {
     return (
         <div>
             <Nav/>
-            <h1>dsf</h1>
+
         </div>
     );
 };

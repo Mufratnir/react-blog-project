@@ -1,4 +1,4 @@
-import {BrowserRouter, Route, Routes} from "react-router-dom";
+import {BrowserRouter, Route, Routes, } from "react-router-dom";
 import Home from "./pages/Home.jsx";
 import Login from "./pages/Login.jsx";
 import Signup from "./pages/Signup.jsx";
@@ -9,6 +9,7 @@ function App() {
 
   return (
     <>
+
         <BrowserRouter>
             <Routes>
                 <Route path="/" element={<Home />} />

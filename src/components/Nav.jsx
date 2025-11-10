@@ -1,9 +1,12 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import {Link, useLocation} from "react-router-dom";
 import Button from "./Button.jsx";
 
 const Nav = () => {
     const [isOpen, setIsOpen] = useState(false);
+    const location = useLocation();
+
+    const isActive = (path) => location.pathname === path;
 
     return (
         <div>
@@ -57,9 +60,9 @@ const Nav = () => {
                     >
 
                         <div className="flex flex-col md:flex-row md:gap-6 text-center text-white w-full md:justify-center">
-                            <Link to="/">Home</Link>
-                            <Link to="/Login">Login</Link>
-                            <Link to="/Signup">Signup</Link>
+                            <Link  to={"/"} className={` ${isActive("/") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Home</Link>
+                            <Link to="/Login" className={` ${isActive("/Login") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Login</Link>
+                            <Link to="/Signup" className={` ${isActive("/Signup") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Signup</Link>
                         </div>
 
 
