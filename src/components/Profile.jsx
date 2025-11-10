@@ -23,7 +23,7 @@ const Profile = (props) => {
         <div className={`relative w-max mx-auto ${props.class}`}  ref={dropdownRef}>
             <button
                 onClick={toggleDropdown}
-                className="flex  gap-4  px-4 py-2.5 bg-[var(--Black_800)] rounded-md text-[var(--Black_500)]"
+                className="flex  gap-4  px-4 py-2.5 bg-[var(--Black_800)] rounded-md text-[var(--Black_500)] cursor-pointer"
             >
                 John Doe
                 <svg

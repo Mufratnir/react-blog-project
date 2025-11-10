@@ -68,9 +68,7 @@ const Nav = () => {
 
 
                         <div className="mt-4 mx-auto md:mt-0 md:ml-auto md:mx-0">
-                            <Link to="/*">
-                                <Button title="Contact" />
-                            </Link>
+                                <Button title="Contact" to={"/*"}/>
                         </div>
                     </div>
                     <Profile class={"hidden md:flex"} />
