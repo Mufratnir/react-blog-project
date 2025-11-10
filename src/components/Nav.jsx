@@ -10,7 +10,7 @@ const Nav = () => {
     return (
         <div>
             <nav className="bg-[var(--Black_900)] flex items-center justify-center relative">
-                <div className="w-full max-w-[1200px] flex flex-col items-center justify-between p-4 md:flex-row">
+                <div className="w-full max-w-[1200px] flex flex-col items-center justify-between p-4 md:flex-row md:px-6">
 
 
                     <div className="w-full flex items-center justify-between md:w-fit">
@@ -58,7 +58,7 @@ const Nav = () => {
                         className={`${isOpen ? "flex" : "hidden"} flex-col  p-5 absolute w-full top-[39px] bg-[var(--Black_900)] md:p-0 md:relative md:top-0 md:flex md:flex-row md:items-center md:justify-between w-full mt-4 md:mt-0`}
                     >
 
-                        <div className="flex flex-col  md:flex-row md:gap-2 text-center text-white w-full md:justify-center">
+                        <div className="flex flex-col gap-6  md:flex-row md:gap-2 text-center text-white w-full md:justify-center">
                             <NavLink title={"Home"} pathName={"/"}/>
                             <NavLink title={"Login"} pathName={"/Login"}/>
                             <NavLink title={"Signup"} pathName={"/Signup"}/>
