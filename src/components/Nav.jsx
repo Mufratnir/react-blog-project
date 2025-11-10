@@ -1,12 +1,11 @@
 import React, { useState } from "react";
-import {Link, useLocation} from "react-router-dom";
+import {Link,} from "react-router-dom";
 import Button from "./Button.jsx";
+import Profile from "./Profile.jsx";
+import NavLink from "./Nav Link.jsx";
 
 const Nav = () => {
     const [isOpen, setIsOpen] = useState(false);
-    const location = useLocation();
-
-    const isActive = (path) => location.pathname === path;
 
     return (
         <div>
@@ -56,22 +55,23 @@ const Nav = () => {
 
 
                     <div
-                        className={`${isOpen ? "flex" : "hidden"} flex-col absolute w-full top-[39px] bg-[var(--Black_900)] md:relative md:top-0 md:flex md:flex-row md:items-center md:justify-between w-full mt-4 md:mt-0`}
+                        className={`${isOpen ? "flex" : "hidden"} flex-col  p-5 absolute w-full top-[39px] bg-[var(--Black_900)] md:p-0 md:relative md:top-0 md:flex md:flex-row md:items-center md:justify-between w-full mt-4 md:mt-0`}
                     >
 
-                        <div className="flex flex-col md:flex-row md:gap-6 text-center text-white w-full md:justify-center">
-                            <Link  to={"/"} className={` ${isActive("/") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Home</Link>
-                            <Link to="/Login" className={` ${isActive("/Login") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Login</Link>
-                            <Link to="/Signup" className={` ${isActive("/Signup") ? 'bg-[var(--Black_800)] text-[var(--Green)]' : 'bg-transparent  text-[var(--White_400)]'} py-2.5 px-4 rounded-md  transition-colors duration-300 delay-75 ease-in-out hover:bg-[var(--Black_800)] hover:text-[var(--Green)]`}>Signup</Link>
+                        <div className="flex flex-col  md:flex-row md:gap-2 text-center text-white w-full md:justify-center">
+                            <NavLink title={"Home"} pathName={"/"}/>
+                            <NavLink title={"Login"} pathName={"/Login"}/>
+                            <NavLink title={"Signup"} pathName={"/Signup"}/>
                         </div>
 
 
-                        <div className="mt-4 md:mt-0 md:ml-auto">
+                        <div className="mt-4 mx-auto md:mt-0 md:ml-auto md:mx-0">
                             <Link to="/*">
                                 <Button title="Contact" />
                             </Link>
                         </div>
                     </div>
+                    <Profile/>
                 </div>
             </nav>
         </div>
