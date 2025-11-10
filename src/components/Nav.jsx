@@ -18,7 +18,7 @@ const Nav = () => {
                             <img src="/img/Logo.svg" alt="Logo" />
                         </Link>
 
-
+                        <div className={"flex items-center justify-center gap-4"}>
                         <button
                             onClick={() => setIsOpen(!isOpen)}
                             type="button"
@@ -51,6 +51,8 @@ const Nav = () => {
                                 )}
                             </svg>
                         </button>
+                        <Profile class={"flex md:hidden"} />
+                        </div>
                     </div>
 
 
@@ -71,7 +73,7 @@ const Nav = () => {
                             </Link>
                         </div>
                     </div>
-                    <Profile/>
+                    <Profile class={"hidden md:flex"} />
                 </div>
             </nav>
         </div>
