@@ -19,7 +19,7 @@ const Footer = () => {
                             </div>
                         </div>
                         <div className={"w-full h-[1px] bg-[var(--Black_800)] "}/>
-                        <div  className={"flex flex-col gap-6 md:flex-row-reverse items-center md:justify-between"}>
+                        <div  className={"flex flex-col items-start gap-6 md:flex-row-reverse items-center md:justify-between"}>
                             <div className={"flex flex-col gap-4"}>
                             <h6 className={"text-[var(--White_300)]"} >Follow Us</h6>
                             <div className="flex  gap-2">
