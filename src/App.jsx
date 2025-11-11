@@ -4,6 +4,7 @@ import Login from "./pages/Login.jsx";
 import Signup from "./pages/Signup.jsx";
 import NotFound from "./pages/404.jsx";
 import './index.css'
+import ForgotPass from "./pages/ForgotPass.jsx";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
                     <Route path="/" element={<Home/>}/>
                     <Route path="/Login" element={<Login/>}/>
                     <Route path="/signup" element={<Signup/>}/>
+                    <Route path="/ForgotPass" element={<ForgotPass/>}/>
                     <Route path="*" element={<NotFound/>}/>
 
                 </Routes>
