@@ -64,7 +64,6 @@ const Nav = () => {
                             <NavLink title={"Home"} pathName={"/"}/>
                             <NavLink title={"Login"} pathName={"/Login"}/>
                             <NavLink title={"Signup"} pathName={"/Signup"}/>
-                            <NavLink title={"Blog"} pathName={"/Blog"}/>
                         </div>
 
 
