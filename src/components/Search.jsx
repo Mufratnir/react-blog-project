@@ -4,7 +4,7 @@ import Input from "./Input.jsx";
 const Search = (props) => {
     return (
         <div>
-            <Input width={props.width} placeholder={"Search..."}/>
+            <Input width={props.width} placeholder={"Search..."} type={"text"}/>
         </div>
     );
 };
